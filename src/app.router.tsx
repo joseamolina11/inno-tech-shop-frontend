@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from "react-router";
+import { createHashRouter, Navigate } from "react-router";
 import ShopLayouts from "./shop/layouts/ShopLayouts";
 import ProductPage from "./shop/pages/product/ProductPage";
 import GenderPages from "./shop/pages/gender/GenderPages";
@@ -17,7 +17,7 @@ import {
 const AuthLayout = lazy(() => import("./auth/layouts/AuthLayout"));
 const AdminLayout = lazy(() => import("./admin/layouts/AdminLayout"));
 
-export const appRouter = createBrowserRouter([
+export const appRouter = createHashRouter([
   {
     path: "/",
     element: <ShopLayouts />,
